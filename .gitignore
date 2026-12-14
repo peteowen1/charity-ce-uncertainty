@@ -1,0 +1,14 @@
+# Raw downloaded spreadsheets and CSVs (reproducible via data-raw/MANIFEST.md)
+data-raw/**/*.xlsx
+data-raw/**/*.csv
+data-raw/givewell-amf/
+data-raw/givewell-smc/
+data-raw/un-igme/
+data-raw/who-wmr/
+
+# R / OS artifacts
+.Rhistory
+.RData
+.Rproj.user
+.DS_Store
+Thumbs.db
