@@ -4,6 +4,10 @@ Reproducible R rebuild and sensitivity analysis of GiveWell's Against Malaria Fo
 
 Instead of wrapping GiveWell's summary point estimates in independent flat distributions, this repo reproduces GiveWell's exact formula run-by-run on GiveWell's own 5,000 simulation draws (`max |diff| < 1e-6` across all 8 programmes and matching the published 25th-75th percentiles to 2 decimal places), then tests what actually moves programme rankings and the probability of falling below GiveWell's **6x** funding bar.
 
+> **How to read `x` (multiples of GiveWell's benchmark):** `1x` = GiveDirectly unconditional cash transfers to families in extreme poverty (~US$1,248 per DALY-equivalent under GiveWell's moral weights). Higher multiples mean more health/wellbeing impact per donor dollar (`6x` = GiveWell's AMF/malaria funding threshold used in these sheets; `10x` = GiveWell's broader top-charity bar).
+
+Companion repo to [`givewell-lookback-audit`](https://github.com/peteowen1/givewell-lookback-audit), [`famine-early-warning-audit`](https://github.com/peteowen1/famine-early-warning-audit), and [`eyesight-cea-australia`](https://github.com/peteowen1/eyesight-cea-australia).
+
 ## Key Findings
 
 1. **Correlated inputs barely change the distribution.** Linking net lifespan, effect size, and cost in Uganda (`rho = 0.3` to `0.6`) moves mean cost-effectiveness from `15.5x` to `15.1x-15.8x` and leaves the share of runs below GiveWell's 6x bar essentially unchanged (`22%` to `22%-23%`). See [`output/uganda-correlated.md`](analysis/amf-bednets/output/uganda-correlated.md).
